@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local SQLite/runtime files
+*.db
+*.db-journal
+*.log
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
